@@ -6,8 +6,7 @@ import { useSelector } from "react-redux";
 
 export default function Login() {
   const pathname = usePathname();
-  const users = useSelector((store) => store.users);
-  console.log(pathname);
+
 
   return (
     <div className="w-full h-screen grid grid-cols-3">
@@ -41,7 +40,7 @@ export default function Login() {
                 Let’s take the next step toward balance together.
               </p>
             </div>
-            <Form pathname={pathname} users={users} />
+            <Form pathname={pathname}  />
           </div>
         </div>
       </div>

@@ -3,8 +3,8 @@ import React from "react";
 import Form from "./Form/Form.jsx";
 import {  useSelector } from "react-redux";
 
-export default function Signin() {
-  const users = useSelector((store) => store.users);
+export default function Signin({ handleSubmit }) {
+  
 
   return (
     <>
@@ -39,7 +39,7 @@ export default function Signin() {
                   Let’s take the next step toward balance together.
                 </p>
               </div>
-              <Form pathname="/register" users={users} />
+              <Form pathname="/register"   />
             </div>
           </div>
         </div>
